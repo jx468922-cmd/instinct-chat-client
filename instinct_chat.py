@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# © 2026 @x_eert (Telegram: https://t.me/x_eert) — جميع الحقوق محفوظة
 # Instinct chat - clean open chat, requests only
 # أوامر: /img مسار_الصورة  |  /exit للخروج
 import base64

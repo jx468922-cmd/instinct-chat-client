@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# © 2026 @x_eert (Telegram: https://t.me/x_eert) — جميع الحقوق محفوظة
 # Instinct (co.instinct.mobile) - requests-only client
 # GraphQL: POST https://api.instinct.com/-/api/graphql
 # Auth: Authorization: Bearer <secretToken>  (from verifySmsOtp / passkey login)
